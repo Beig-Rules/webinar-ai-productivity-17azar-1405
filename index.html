@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>وبینار بهره‌وری با هوش مصنوعی</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#F4F4F2;--surface:#fff;--text:#0A0A0A;--muted:#6B6B6B;--stroke:#E2E2E0;--inverse:#0A0A0A;--on:#F4F4F2}
+    *{box-sizing:border-box}body{font-family:Vazirmatn,Tahoma,sans-serif;background:var(--bg);color:var(--text);margin:0;line-height:1.7}
+    .container{max-width:960px;margin:0 auto;padding:0 1.5rem}
+    header{padding:5rem 0 3rem;text-align:center}h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:800;margin:0 0 1rem}
+    .date{background:var(--inverse);color:var(--on);display:inline-block;padding:0.4rem 1rem;border-radius:4px;font-weight:700;margin-bottom:1rem}
+    .subtitle{font-size:1.2rem;color:var(--muted);max-width:600px;margin:0 auto 2rem}
+    .cta{display:inline-block;background:var(--inverse);color:var(--on);padding:1rem 2.5rem;text-decoration:none;font-weight:700;border-radius:4px}
+    section{padding:4rem 0;border-top:1px solid var(--stroke)}h2{font-size:2rem;font-weight:700;margin-bottom:1.5rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+    .card{background:var(--surface);border:1px solid var(--stroke);padding:1.5rem;border-radius:6px}
+    footer{padding:2rem 0;text-align:center;color:var(--muted);border-top:1px solid var(--stroke)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="date">سه‌شنبه ۲۵ آذر ۱۴۰۵ — ساعت ۱۸:۳۰</div>
+      <h1>بهره‌وری ۱۰ برابر با ابزارهای هوش مصنوعی</h1>
+      <p class="subtitle">وبینار رایگان ۹۰ دقیقه‌ای برای فریلنسرها و مدیرانی که می‌خواهند سریع‌تر کار کنند بدون از دست دادن کیفیت.</p>
+      <a href="#register" class="cta">ثبت‌نام رایگان</a>
+    </header>
+    <section>
+      <h2>چه چیز یاد می‌گیرید؟</h2>
+      <div class="grid">
+        <div class="card"><h3>ابزارهای عملی</h3><p>۵ ابزار هوش مصنوعی که همین امروز می‌توانید استفاده کنید.</p></div>
+        <div class="card"><h3>سیستم کاری</h3><p>چگونه ابزارها را در روال روزانه خود جای بدهید.</p></div>
+        <div class="card"><h3>قالب آماده</h3><p>پرامپت‌ها و قالب‌هایی که می‌توانید کپی کنید.</p></div>
+      </div>
+    </section>
+    <section id="register">
+      <h2>ثبت‌نام</h2>
+      <div class="card" style="max-width:480px;margin:0 auto;text-align:center">
+        <p>ظرفیت محدود است. لینک ورود ۲۴ ساعت قبل از شروع ارسال می‌شود.</p>
+        <a href="#" class="cta" onclick="alert('ثبت‌نام با موفقیت انجام شد. ایمیل تأیید به زودی می‌رسد.');return false;">ثبت‌نام کنید</a>
+      </div>
+    </section>
+    <footer><p>وبینار آنلاین رایگان — ۱۷ آذر ۱۴۰۵</p></footer>
+  </div>
+</body>
+</html>
